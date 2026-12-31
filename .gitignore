@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Runtime logs, packet captures, and generated outputs
+*.log
+*.pcap
+*.pcapng
+ml_analyzed_traffic.csv
+
+# GNS3 runtime files, backups, and proprietary IOS/VM images (DO NOT COMMIT)
+project-files/
+*.gns3.backup
+*.image
+*.bin
+*.md5sum
+*.ova
+*.vmdk
+*.vdi
+
+# Documents / unpublished manuscripts
+*.docx
+*.pptx
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
